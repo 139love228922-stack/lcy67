@@ -1,0 +1,49 @@
+@font-face {
+  font-family: 'Shippori Mincho';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url(./f0.woff2) format('woff2');
+  unicode-range: U+21-7d, U+b7, U+2014, U+2026, U+2192, U+2194, U+2500, U+3041-3094, U+3099-309a, U+30a1-30f4, U+30f7-30fa, U+30fc, U+4e09-4e0a, U+4e8b, U+4f3c, U+5149, U+521d, U+535a, U+53c8, U+53cd, U+5408, U+541b, U+54bd, U+55e4, U+56f3, U+58eb, U+5916, U+5931, U+5c04, U+5c71, U+5f35, U+5f53, U+6253, U+6587, U+659c, U+6625, U+663c, U+6674, U+6804, U+6843, U+685c, U+6885, U+6c34, U+6c88, U+6cd5, U+6ce3, U+6d88, U+6e08, U+6e9c, U+7126, U+771f, U+7adc, U+7b8d, U+80c6, U+80e1, U+8108, U+810a, U+8133, U+8179, U+820c, U+88ab, U+88cf, U+898b, U+8aac-8aad, U+8e35, U+9006, U+900f, U+9019, U+90ce, U+9306, U+9752, U+97f3, U+98a8, U+9ac4, U+9cf6;
+}
+@font-face {
+  font-family: 'Zen Kaku Gothic New';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(./f1.woff2) format('woff2');
+  unicode-range: U+21-7d, U+b7, U+2014, U+2026, U+2192, U+2194, U+2500, U+3041-3094, U+3099-309a, U+30a1-30f4, U+30f7-30fa, U+30fc, U+4e09-4e0a, U+4e8b, U+4f3c, U+5149, U+521d, U+535a, U+53c8, U+53cd, U+5408, U+541b, U+54bd, U+55e4, U+56f3, U+58eb, U+5916, U+5931, U+5c04, U+5c71, U+5f35, U+5f53, U+6253, U+6587, U+659c, U+6625, U+663c, U+6674, U+6804, U+6843, U+685c, U+6885, U+6c34, U+6c88, U+6cd5, U+6ce3, U+6d88, U+6e08, U+6e9c, U+7126, U+771f, U+7adc, U+7b8d, U+80c6, U+80e1, U+8108, U+810a, U+8133, U+8179, U+820c, U+88ab, U+88cf, U+898b, U+8aac-8aad, U+8e35, U+9006, U+900f, U+9019, U+90ce, U+9306, U+9752, U+97f3, U+98a8, U+9ac4, U+9cf6;
+}
+@font-face {
+  font-family: 'Zen Kaku Gothic New';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./f2.woff2) format('woff2');
+  unicode-range: U+21-7d, U+b7, U+2014, U+2026, U+2192, U+2194, U+2500, U+3041-3094, U+3099-309a, U+30a1-30f4, U+30f7-30fa, U+30fc, U+4e09-4e0a, U+4e8b, U+4f3c, U+5149, U+521d, U+535a, U+53c8, U+53cd, U+5408, U+541b, U+54bd, U+55e4, U+56f3, U+58eb, U+5916, U+5931, U+5c04, U+5c71, U+5f35, U+5f53, U+6253, U+6587, U+659c, U+6625, U+663c, U+6674, U+6804, U+6843, U+685c, U+6885, U+6c34, U+6c88, U+6cd5, U+6ce3, U+6d88, U+6e08, U+6e9c, U+7126, U+771f, U+7adc, U+7b8d, U+80c6, U+80e1, U+8108, U+810a, U+8133, U+8179, U+820c, U+88ab, U+88cf, U+898b, U+8aac-8aad, U+8e35, U+9006, U+900f, U+9019, U+90ce, U+9306, U+9752, U+97f3, U+98a8, U+9ac4, U+9cf6;
+}
+@font-face {
+  font-family: 'Zen Kaku Gothic New';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./f3.woff2) format('woff2');
+  unicode-range: U+21-7d, U+b7, U+2014, U+2026, U+2192, U+2194, U+2500, U+3041-3094, U+3099-309a, U+30a1-30f4, U+30f7-30fa, U+30fc, U+4e09-4e0a, U+4e8b, U+4f3c, U+5149, U+521d, U+535a, U+53c8, U+53cd, U+5408, U+541b, U+54bd, U+55e4, U+56f3, U+58eb, U+5916, U+5931, U+5c04, U+5c71, U+5f35, U+5f53, U+6253, U+6587, U+659c, U+6625, U+663c, U+6674, U+6804, U+6843, U+685c, U+6885, U+6c34, U+6c88, U+6cd5, U+6ce3, U+6d88, U+6e08, U+6e9c, U+7126, U+771f, U+7adc, U+7b8d, U+80c6, U+80e1, U+8108, U+810a, U+8133, U+8179, U+820c, U+88ab, U+88cf, U+898b, U+8aac-8aad, U+8e35, U+9006, U+900f, U+9019, U+90ce, U+9306, U+9752, U+97f3, U+98a8, U+9ac4, U+9cf6;
+}
+
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url(./orbitron-0.woff2) format('woff2');
+  unicode-range: U+2b, U+2d-3a, U+41-5a, U+61-7a;
+}
+@font-face {
+  font-family: 'Orbitron';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(./orbitron-0.woff2) format('woff2');
+  unicode-range: U+2b, U+2d-3a, U+41-5a, U+61-7a;
+}

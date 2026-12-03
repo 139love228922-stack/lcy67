@@ -1,0 +1,66 @@
+@import "tailwindcss";
+@import "./fonts/faces.css";
+
+@theme {
+  --color-bg: #05060d;
+  --color-surface: #0c1220;
+  --color-raised: #141c30;
+  --color-fg: #d7fff6;
+  --color-muted: #7f9cae;
+  --color-accent: #2ef2ff;
+  --color-ink: #041018;
+  --color-line: #1c3a4a;
+  --color-ez: #3dff8a;
+  --color-mid: #ffe14a;
+  --color-hard: #ff8a2a;
+  --color-night: #c44dff;
+  --font-display: "Orbitron", "Zen Kaku Gothic New", sans-serif;
+  --font-sans: "Zen Kaku Gothic New", "PingFang TC", "Microsoft JhengHei", "Hiragino Sans", "Yu Gothic", sans-serif;
+  --radius-card: 0.2rem;
+}
+
+@layer base {
+  button:not(:disabled),
+  [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+
+  html {
+    background: var(--color-bg);
+    color: var(--color-fg);
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--color-bg);
+    background-image:
+      linear-gradient(color-mix(in srgb, var(--color-accent) 16%, transparent) 1px, transparent 1px),
+      linear-gradient(90deg, color-mix(in srgb, var(--color-accent) 16%, transparent) 1px, transparent 1px);
+    background-size: 48px 48px;
+    font-family: var(--font-sans);
+    line-height: 1.5;
+  }
+
+  h1,
+  h2 {
+    text-wrap: balance;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .rise {
+    animation: rise 220ms ease-out;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}

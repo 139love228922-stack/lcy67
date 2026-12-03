@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "読み当て",
+      "hasCanvas": false,
+      "bodyTextLen": 597,
+      "bodyTextHash": "69716cd72b4ee772fb6c6dc330b044f05d6d9557aaf08bdaaf5f0247a764d418",
+      "bodyTextPrefix": "LYRIC READINGS EN 繁 日 読み当て 24 words on a night-city link. Faster",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "読み当て",
+      "hasCanvas": false,
+      "bodyTextLen": 597,
+      "bodyTextHash": "69716cd72b4ee772fb6c6dc330b044f05d6d9557aaf08bdaaf5f0247a764d418",
+      "bodyTextPrefix": "LYRIC READINGS EN 繁 日 読み当て 24 words on a night-city link. Faster",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
